@@ -1,0 +1,72 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: radial-gradient(circle at top, #ff9a9e, #fad0c4);
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  text-align: center;
+  color: #fff;
+  z-index: 2;
+}
+
+h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+  text-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+p {
+  font-size: 1.4rem;
+  margin-bottom: 30px;
+}
+
+.buttons button {
+  padding: 14px 30px;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  margin: 10px;
+  transition: transform 0.2s ease;
+}
+
+#yes {
+  background: white;
+  color: #ff4d6d;
+}
+
+#no {
+  background: #ff4d6d;
+  color: white;
+  position: absolute;
+}
+
+.buttons button:hover {
+  transform: scale(1.1);
+}
+
+/* Floating Hearts */
+.hearts::before {
+  content: "💖 💕 💘 💗 💞";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  font-size: 2rem;
+  animation: float 10s linear infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(100vh); opacity: 0; }
+  100% { transform: translateY(-100vh); opacity: 1; }
+}
